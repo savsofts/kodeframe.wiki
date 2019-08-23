@@ -3,7 +3,7 @@
 3) Create MySql database (Assign username and password to it, if not assigned)
 4) Import kodeframe.sql file (available in root folder of project) into MySql database.
 5) Open kodeframe_config.php file (available in root folder of project) and update base url and database credentials.
-6) Save the file and visit http://domainName.com/installationFolder/ 
+6) Save the file and visit base url (eg. http://domainName.com/installationFolder/ )
 7) Super Admin logins are:
    Username:  superadmin
    Password:  admin
